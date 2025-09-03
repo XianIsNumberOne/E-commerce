@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins" , sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #000;
+    color: #fff;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(img/header-image.png);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position: relative;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.btn{
+    color: #fff;
+    background: red;
+    width: 100px;
+    padding: 10px 5px ;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: ease 0.5s;
+    cursor: pointer;
+}
+button:hover{
+    background: rgb(129, 26, 26);
+}
+.content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+h1{
+    font-size: 75px;
+    line-height: 100px;
+    font-weight: bold;
+}
+h3{
+    padding: 20px 0;
+}
+p{
+    padding: 10px 0;
+}
+.email-signup{
+    display: flex;
+}
+.email-signup input{
+    width: 400px;
+    padding: 20px;
+    margin-left: 50px;
+    background: transparent;
+    border: #fff solid 1px;
+    outline: #3f3e3e9b;
+    border-radius: 10px;
+    color: #fff;
+}
+.email-signup button{
+    width: 300px;
+    margin-left: 10px;
+    background: red;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 35px;
+    cursor: pointer;
+    transition: ease 0.5s;
+    border-radius: 10px;
+}
+.email-signup button:hover{
+    background:rgb(129, 26, 26) ;
+}
+.features{
+    padding: 50px 12%;
+    font-size: 22px;
+}
+.row{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+}
+.text-col{
+    flex-basis: 50%;
+    margin-bottom: 20px;
+}
+.img-col{
+    flex-basis: 50%;
+    margin-bottom: 20px;
+}
+.img-col img{
+    display: block;
+    width: 90%;
+    margin: auto;
+}
+.features h2{
+    font-size: 50px;
+    font-weight: 600px;
+    margin-bottom: 10px;
+}
+
+
+
+
